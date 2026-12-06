@@ -1,9 +1,24 @@
-<p align="center">
-  <img width="1600" height="987" alt="ascii-portrait-mono-photo" src="https://github.com/user-attachments/assets/fa289eec-1d35-4a40-bcf3-b539860639c3" />
-</p>
-
-<h1 align="center">Hi 👋, I'm Avnish!</h1>
-<h3 align="center">An iOS 📱 developer flying with ssswift.....🕊️ & 2026 Apple Swift Student Challenge Winner 🏆</h3>
+<table>
+  <tr>
+    <td width="45%" align="center">
+      <img src="https://github.com/user-attachments/assets/fa289eec-1d35-4a40-bcf3-b539860639c3" alt="ascii-portrait-mono-photo" width="100%" />
+    </td>
+    <td width="55%" valign="middle">
+      <h1>Hi 👋, I'm Avnish!</h1>
+      <h3>An iOS 📱 developer flying with ssswift.....🕊️</h3>
+      <p>🏆 <strong>2026 Apple Swift Student Challenge Winner</strong></p>
+      <p>Building native iOS experiences with Swift, SwiftUI, and ARKit.</p>
+      <br />
+      <p><strong>Connect with me:</strong></p>
+      <a href="https://www.linkedin.com/in/avnishsingh154/" target="_blank">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      </a>
+      <a href="mailto:avnishsinghh152005@gmail.com">
+        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -37,40 +52,17 @@
 
 ---
 
-### 🕸️ Other profiles 🕸️
-
-**Connect with me here:**
-<p align="left">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/YOUR_X_HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
-
-**Coding Profiles:**
-<p align="left">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-  <a href="https://www.geeksforgeeks.org/user/YOUR_GFG_HANDLE" target="_blank">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
-  </a>
-</p>
-
----
-
 ### 🚂 Some data from Github headquater 🚂
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Avnish1519&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Avnish1519's GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Avnish1519&theme=tokyonight&hide_border=true" alt="Avnish1519's GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Avnish1519&layout=compact&theme=tokyonight&hide_border=true" alt="Avnish1519's Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Avnish1519&theme=tokyo-night&hide_border=true" alt="Avnish1519's Contribution Graph" />
 </p>
