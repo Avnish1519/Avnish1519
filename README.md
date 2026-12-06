@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=230&section=header&text=Avnish%20Singh&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=iOS%20Developer%20%E2%80%A2%20Swift%20Student%20Challenge%202026%20Winner&descSize=18&descAlignY=58" width="100%" alt="header" />
+
+</div>
+
+<div align="center">
+
 <a href="https://github.com/Avnish1519">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=F05138&center=true&vCenter=true&width=720&height=60&lines=Hi+%F0%9F%91%8B+I'm+Avnish;Flying+with+ssswift...+%F0%9F%95%8A%EF%B8%8F;Building+native+iOS+experiences+%F0%9F%93%B1;SwiftUI+%E2%80%A2+ARKit+%E2%80%A2+SwiftData+%E2%80%A2+MapKit;Turning+ideas+into+apps+you+can+touch+%E2%9C%A8" alt="Typing SVG" />
 </a>
@@ -35,16 +41,8 @@ struct Avnish: Developer {
 
 <br/>
 
-<!-- ═══════════════ HEADER ═══════════════ -->
+<!-- ═══════════════ LINKS ═══════════════ -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=230&section=header&text=Avnish%20Singh&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=iOS%20Developer%20%E2%80%A2%20Swift%20Student%20Challenge%202026%20Winner&descSize=18&descAlignY=58" width="100%" alt="header" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/%F0%9F%8F%86_Apple_Swift_Student_Challenge-2026_Winner-F05138?style=for-the-badge&labelColor=000000" alt="Swift Student Challenge Winner" />
-
-<br/><br/>
 
 <a href="https://www.linkedin.com/in/avnishsingh154/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:avnishsinghh152005@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
@@ -106,7 +104,6 @@ struct Avnish: Developer {
 
 **🌐 Web & Tools**
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
