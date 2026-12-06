@@ -1,12 +1,44 @@
+<div align="center">
+
+<a href="https://github.com/Avnish1519">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=F05138&center=true&vCenter=true&width=720&height=60&lines=Hi+%F0%9F%91%8B+I'm+Avnish;Flying+with+ssswift...+%F0%9F%95%8A%EF%B8%8F;Building+native+iOS+experiences+%F0%9F%93%B1;SwiftUI+%E2%80%A2+ARKit+%E2%80%A2+SwiftData+%E2%80%A2+MapKit;Turning+ideas+into+apps+you+can+touch+%E2%9C%A8" alt="Typing SVG" />
+</a>
+
+</div>
+
+<!-- ═══════════════ ABOUT (now at the very top) ═══════════════ -->
+<table align="center" width="100%">
+  <tr>
+    <td width="420" align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/fa289eec-1d35-4a40-bcf3-b539860639c3" alt="ascii-portrait" width="400" />
+    </td>
+    <td valign="middle">
+
+```swift
+import SwiftUI
+import ARKit
+
+struct Avnish: Developer {
+    let role = "iOS Developer 📱"
+    let win  = "Swift Student Challenge '26 🏆"
+    let uses = ["Swift", "SwiftUI", "ARKit"]
+    let data = ["SwiftData", "MapKit"]
+    let api  = ["Python", "FastAPI", "Supabase"]
+    let now  = "Bringing AR to real life"
+    let fun  = "Debug with ☕, ship with 🕊️"
+}
+```
+
+</td>
+  </tr>
+</table>
+
+<br/>
 
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=230&section=header&text=Avnish%20Singh&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=iOS%20Developer%20%E2%80%A2%20Swift%20Student%20Challenge%202026%20Winner&descSize=18&descAlignY=58" width="100%" alt="header" />
-
-<a href="https://github.com/Avnish1519">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=F05138&center=true&vCenter=true&width=720&height=60&lines=Hi+%F0%9F%91%8B+I'm+Avnish;Flying+with+ssswift...+%F0%9F%95%8A%EF%B8%8F;Building+native+iOS+experiences+%F0%9F%93%B1;SwiftUI+%E2%80%A2+ARKit+%E2%80%A2+SwiftData+%E2%80%A2+MapKit;Turning+ideas+into+apps+you+can+touch+%E2%9C%A8" alt="Typing SVG" />
-</a>
 
 <br/>
 
@@ -21,38 +53,6 @@
 </div>
 
 <br/>
-
-<!-- ═══════════════ ABOUT ═══════════════ -->
-<table>
-  <tr>
-    <td width="42%" align="center">
-      <img src="https://github.com/user-attachments/assets/fa289eec-1d35-4a40-bcf3-b539860639c3" alt="ascii-portrait" width="100%" />
-    </td>
-    <td width="58%" valign="top">
-
-```swift
-import SwiftUI
-import ARKit
-
-struct Avnish: Developer {
-    let role      = "iOS Developer 📱"
-    let wins      = ["Apple Swift Student Challenge 2026 🏆"]
-    let buildsWith = ["Swift", "SwiftUI", "ARKit", "SwiftData", "MapKit"]
-    let backend   = ["Python", "FastAPI", "Supabase"]
-    let currently = "Pushing pixels into the real world with AR"
-    let funFact   = "I debug with ☕ and ship with 🕊️"
-
-    var body: some Passion {
-        Code()
-            .padding(.horizontal, .infinity)
-            .foregroundStyle(.orange.gradient)
-    }
-}
-```
-
-</td>
-  </tr>
-</table>
 
 <!-- ═══════════════ WHAT I DO ═══════════════ -->
 <h2 align="center">⚡ What I Actually Build ⚡</h2>
@@ -120,20 +120,7 @@ struct Avnish: Developer {
 <h2 align="center">📊 GitHub Headquarters 📊</h2>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Avnish1519&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
   <img height="180" src="https://streak-stats.demolab.com/?user=Avnish1519&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Avnish1519&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Avnish1519&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Avnish1519&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" alt="Contribution Graph" />
 </p>
 
 <!-- ═══════════════ SNAKE ═══════════════ -->
