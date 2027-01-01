@@ -1,24 +1,25 @@
- &lt;div align="center"&gt;
 
-&lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,14,18,20,24&amp;height=230&amp;section=header&amp;text=Avnish%20Singh&amp;fontSize=64&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=iOS%20Developer%20%E2%80%A2%20Swift%20Student%20Challenge%202026%20Winner&amp;descSize=18&amp;descAlignY=58" width="100%" alt="header" /&gt;
+<div align="center">
 
-&lt;/div&gt;
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=230&section=header&text=Avnish%20Singh&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=iOS%20Developer%20%E2%80%A2%20Swift%20Student%20Challenge%202026%20Winner&descSize=18&descAlignY=58" width="100%" alt="header" />
 
-&lt;div align="center"&gt;
+</div>
 
-&lt;a href="https://github.com/Avnish1519"&gt;
-  &lt;img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;duration=3000&amp;pause=900&amp;color=F05138&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=60&amp;lines=Hi+%F0%9F%91%8B+I'm+Avnish;Flying+with+ssswift...+%F0%9F%95%8A%EF%B8%8F;Building+native+iOS+experiences+%F0%9F%93%B1;SwiftUI+%E2%80%A2+ARKit+%E2%80%A2+SwiftData+%E2%80%A2+MapKit;Turning+ideas+into+apps+you+can+touch+%E2%9C%A8" alt="Typing SVG" /&gt;
-&lt;/a&gt;
+<div align="center">
 
-&lt;/div&gt;
+<a href="https://github.com/Avnish1519">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=F05138&center=true&vCenter=true&width=720&height=60&lines=Hi+%F0%9F%91%8B+I'm+Avnish;Flying+with+ssswift...+%F0%9F%95%8A%EF%B8%8F;Building+native+iOS+experiences+%F0%9F%93%B1;SwiftUI+%E2%80%A2+ARKit+%E2%80%A2+SwiftData+%E2%80%A2+MapKit;Turning+ideas+into+apps+you+can+touch+%E2%9C%A8" alt="Typing SVG" />
+</a>
 
-&lt;!-- ═══════════════ ABOUT ═══════════════ --&gt;
-&lt;table align="center" width="100%"&gt;
-  &lt;tr&gt;
-    &lt;td width="420" align="center" valign="middle"&gt;
-      &lt;img src="https://github.com/user-attachments/assets/fa289eec-1d35-4a40-bcf3-b539860639c3" alt="ascii-portrait" width="400" /&gt;
-    &lt;/td&gt;
-    &lt;td valign="middle"&gt;
+</div>
+
+<!-- ABOUT -->
+<table align="center" width="100%">
+  <tr>
+    <td width="420" align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/fa289eec-1d35-4a40-bcf3-b539860639c3" alt="ascii-portrait" width="400" />
+    </td>
+    <td valign="middle">
 
 ```swift
 import SwiftUI
@@ -35,124 +36,123 @@ struct Avnish: Developer {
 }
 ```
 
-&lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+</td>
+  </tr>
+</table>
 
-&lt;br/&gt;
+<br/>
 
-&lt;!-- ═══════════════ LINKS ═══════════════ --&gt;
-&lt;div align="center"&gt;
+<!-- LINKS -->
+<div align="center">
 
-&lt;a href="https://www.linkedin.com/in/avnishsingh154/"&gt;
-  &lt;img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /&gt;
-&lt;/a&gt;
-&lt;a href="mailto:avnishsinghh152005@gmail.com"&gt;
-  &lt;img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /&gt;
-&lt;/a&gt;
+<a href="https://www.linkedin.com/in/avnishsingh154/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:avnishsinghh152005@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
 
-&lt;br/&gt;&lt;br/&gt;
+<br/><br/>
 
-&lt;img src="https://img.shields.io/badge/✦-BUILDING%20IDEAS%20INTO%20REALITY-F05138?style=flat-square" alt="Building ideas into reality" /&gt;
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1200&color=F05138&center=true&vCenter=true&width=500&height=30&lines=Curiosity+drives+me.+Code+defines+me.;Dream.+Design.+Develop.+Repeat.;Turning+coffee+into+code+%E2%98%95" alt="Creative tagline" />
 
-&lt;/div&gt;
+</div>
 
-&lt;br/&gt;
+<br/>
 
-&lt;!-- ═══════════════ WHAT I DO ═══════════════ --&gt;
-&lt;h2 align="center"&gt;⚡ What I Actually Build ⚡&lt;/h2&gt;
+<!-- WHAT I DO -->
+<h2 align="center">⚡ What I Actually Build ⚡</h2>
 
-&lt;table align="center"&gt;
-  &lt;tr&gt;
-    &lt;td align="center" width="25%"&gt;
-      &lt;h3&gt;📱&lt;/h3&gt;
-      &lt;b&gt;Native iOS Apps&lt;/b&gt;&lt;br/&gt;
-      &lt;sub&gt;Clean, fast SwiftUI interfaces with smooth animations&lt;/sub&gt;
-    &lt;/td&gt;
-    &lt;td align="center" width="25%"&gt;
-      &lt;h3&gt;🕶️&lt;/h3&gt;
-      &lt;b&gt;Augmented Reality&lt;/b&gt;&lt;br/&gt;
-      &lt;sub&gt;ARKit experiences that blend digital with the real world&lt;/sub&gt;
-    &lt;/td&gt;
-    &lt;td align="center" width="25%"&gt;
-      &lt;h3&gt;🗺️&lt;/h3&gt;
-      &lt;b&gt;Location &amp;amp; Data&lt;/b&gt;&lt;br/&gt;
-      &lt;sub&gt;MapKit + SwiftData for apps that remember and navigate&lt;/sub&gt;
-    &lt;/td&gt;
-    &lt;td align="center" width="25%"&gt;
-      &lt;h3&gt;☁️&lt;/h3&gt;
-      &lt;b&gt;Full-Stack Power&lt;/b&gt;&lt;br/&gt;
-      &lt;sub&gt;FastAPI + Supabase backends to back the apps up&lt;/sub&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <h3>📱</h3>
+      <b>Native iOS Apps</b><br/>
+      <sub>Clean, fast SwiftUI interfaces with smooth animations</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🕶️</h3>
+      <b>Augmented Reality</b><br/>
+      <sub>ARKit experiences that blend digital with the real world</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🗺️</h3>
+      <b>Location &amp; Data</b><br/>
+      <sub>MapKit + SwiftData for apps that remember and navigate</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>☁️</h3>
+      <b>Full-Stack Power</b><br/>
+      <sub>FastAPI + Supabase backends to back the apps up</sub>
+    </td>
+  </tr>
+</table>
 
-&lt;!-- ═══════════════ TECH STACK ═══════════════ --&gt;
-&lt;h2 align="center"&gt;🧰 Tech Stack 🧰&lt;/h2&gt;
+<!-- TECH STACK -->
+<h2 align="center">🧰 Tech Stack 🧰</h2>
 
-&lt;div align="center"&gt;
+<div align="center">
 
 **📱 Apple Ecosystem**
 
-&lt;img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&amp;logo=swift&amp;logoColor=white" alt="Swift" /&gt;
-&lt;img src="https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&amp;logo=swift&amp;logoColor=white" alt="SwiftUI" /&gt;
-&lt;img src="https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="UIKit" /&gt;
-&lt;img src="https://img.shields.io/badge/ARKit-000000?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="ARKit" /&gt;
-&lt;img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&amp;logo=xcode&amp;logoColor=white" alt="Xcode" /&gt;
-&lt;img src="https://img.shields.io/badge/SwiftData-FF6F00?style=for-the-badge&amp;logo=swift&amp;logoColor=white" alt="SwiftData" /&gt;
-&lt;img src="https://img.shields.io/badge/MapKit-34C759?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="MapKit" /&gt;
+<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
+<img src="https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI" />
+<img src="https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&logo=apple&logoColor=white" alt="UIKit" />
+<img src="https://img.shields.io/badge/ARKit-000000?style=for-the-badge&logo=apple&logoColor=white" alt="ARKit" />
+<img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" />
+<img src="https://img.shields.io/badge/SwiftData-FF6F00?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftData" />
+<img src="https://img.shields.io/badge/MapKit-34C759?style=for-the-badge&logo=apple&logoColor=white" alt="MapKit" />
 
-**⚙️ Languages &amp;amp; Backend**
+**⚙️ Languages & Backend**
 
-&lt;img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" /&gt;
-&lt;img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" /&gt;
-&lt;img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&amp;logo=c%2B%2B&amp;logoColor=white" alt="C++" /&gt;
-&lt;img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase" /&gt;
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
 
-**🌐 Web &amp;amp; Tools**
+**🌐 Web & Tools**
 
-&lt;img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /&gt;
-&lt;img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" /&gt;
-&lt;img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" /&gt;
-&lt;img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3" /&gt;
-&lt;img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" /&gt;
-&lt;img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /&gt;
+<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
-&lt;/div&gt;
+</div>
 
-&lt;!-- ═══════════════ GITHUB STATS ═══════════════ --&gt;
-&lt;h2 align="center"&gt;📊 GitHub Headquarters 📊&lt;/h2&gt;
+<!-- GITHUB STATS -->
+<h2 align="center">📊 GitHub Headquarters 📊</h2>
 
-&lt;p align="center"&gt;
-  &lt;img height="180" src="https://streak-stats.demolab.com/?user=Avnish1519&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117" alt="GitHub Streak" /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img height="180" src="https://streak-stats.demolab.com/?user=Avnish1519&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
 
-&lt;!-- ═══════════════ SNAKE ═══════════════ --&gt;
-&lt;!-- Needs the workflow in .github/workflows/snake.yml --&gt;
-&lt;h2 align="center"&gt;🐍 The Snake Eats My Commits 🐍&lt;/h2&gt;
+<!-- SNAKE -->
+<h2 align="center">🐍 The Snake Eats My Commits 🐍</h2>
 
-&lt;p align="center"&gt;
-  &lt;picture&gt;
-    &lt;source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Avnish1519/Avnish1519/output/github-snake-dark.svg" /&gt;
-    &lt;source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Avnish1519/Avnish1519/output/github-snake.svg" /&gt;
-    &lt;img alt="snake animation" src="https://raw.githubusercontent.com/Avnish1519/Avnish1519/output/github-snake-dark.svg" /&gt;
-  &lt;/picture&gt;
-&lt;/p&gt;
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Avnish1519/Avnish1519/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Avnish1519/Avnish1519/output/github-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/Avnish1519/Avnish1519/output/github-snake-dark.svg" />
+  </picture>
+</p>
 
-&lt;!-- ═══════════════ QUOTE + FOOTER ═══════════════ --&gt;
-&lt;div align="center"&gt;
+<!-- QUOTE + FOOTER -->
+<div align="center">
 
-&lt;img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" alt="quote" /&gt;
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote" />
 
-&lt;h3&gt;🕊️ Let's build something that feels like magic. 🕊️&lt;/h3&gt;
+<h3>🕊️ Let's build something that feels like magic. 🕊️</h3>
 
-&lt;a href="https://www.linkedin.com/in/avnishsingh154/"&gt;
-  &lt;img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect" /&gt;
-&lt;/a&gt;
-&lt;a href="mailto:avnishsinghh152005@gmail.com"&gt;
-  &lt;img src="https://img.shields.io/badge/Say%20Hello-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /&gt;
-&lt;/a&gt;
+<a href="https://www.linkedin.com/in/avnishsingh154/">
+  <img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect" />
+</a>
+<a href="mailto:avnishsinghh152005@gmail.com">
+  <img src="https://img.shields.io/badge/Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-&lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,14,18,20,24&amp;height=120&amp;section=footer" width="100%" alt="footer" /&gt;
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=120&section=footer" width="100%" alt="footer" />
 
-&lt;/div&gt;
+</div>
